@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Numeros Primos y Compuestos</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Numeros Primos y Compuestos</h1>
+
+        <p>
+            Ingresa un numero para comprobar si es primo o compuesto.
+        </p>
+
+        <label for="numero">Ingresa un numero:</label>
+
+        <input
+            type="text"
+            id="numero"
+            placeholder="Escribe cualquier cosa"
+            autocomplete="off"
+        >
+
+        <div class="botones">
+            <button id="btnComprobar">Comprobar</button>
+            <button id="btnLimpiar" type="button">Limpiar</button>
+        </div>
+
+        <div id="resultado" aria-live="polite"></div>
+
+    </div>
+
+    <script src="script.js?v=3"></script>
+
+</body>
+
+</html>
